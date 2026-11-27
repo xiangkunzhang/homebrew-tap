@@ -2,13 +2,13 @@ cask "velan" do
   version "0.1.0"
 
   on_arm do
-    sha256 "<Velan-darwin-arm64.zip 的 sha256>"
-    url "https://github.com/xiangkunzhang/Velan/releases/download/v#{version}/Velan-darwin-arm64.zip"
+    sha256 "6adfb29453a6335d5bdf91523df99357f12d8032e96cc4c7f67a053f2f0a3a51"
+    url "https://github.com/xiangkunzhang/Velan/releases/download/v#{version}/Velan-darwin-arm64.dmg"
   end
 
   on_intel do
-    sha256 "<Velan-darwin-amd64.zip 的 sha256>"
-    url "https://github.com/xiangkunzhang/Velan/releases/download/v#{version}/Velan-darwin-amd64.zip"
+    sha256 "e7bab25fc95411b08c5b0b734ba4104479d66bf3b744ba1e6e83ab932f918c90"
+    url "https://github.com/xiangkunzhang/Velan/releases/download/v#{version}/Velan-darwin-amd64.dmg"
   end
 
   name "Velan"
@@ -19,6 +19,6 @@ cask "velan" do
 
   zap trash: [
     "~/Library/Application Support/Velan",
-    "~/Library/Preferences/com.xiangkunzhang.velan.plist",
+    "~/Library/Preferences/com.velan.app.plist",
   ]
 end
