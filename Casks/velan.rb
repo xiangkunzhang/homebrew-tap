@@ -1,13 +1,13 @@
 cask "velan" do
-  version "0.2.3"
+  version "0.2.4"
 
   on_arm do
-    sha256 "b667576f43a1f4d3a7135be9573c9b3ca521900e14045b99f24c2388d27901a6"
+    sha256 "68094977b757958033a4bc366f36050a2d9d84f8c165a56c6473fdc7f7a48fd4"
     url "https://github.com/xiangkunzhang/Velan/releases/download/v#{version}/Velan-darwin-arm64.dmg"
   end
 
   on_intel do
-    sha256 "2d2b8ae3ad3b9b4c1e858eed877790f5aa7d32eac9cd00b752b192854f3ac72f"
+    sha256 "cc314eefac6b0eaac226a128d9555b925a670ca21190e0ddbbec937dfe32a301"
     url "https://github.com/xiangkunzhang/Velan/releases/download/v#{version}/Velan-darwin-amd64.dmg"
   end
 
